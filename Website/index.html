@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore programs, faculty, and admissions at the Creative Technology Department.">
+  <title>Creative Technology Department</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="admissions.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">Creative Technology Department</a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#programs">Programs</a><a href="#faculty">Faculty</a><a href="#admissions">Admissions</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap section introduction" id="home" aria-labelledby="welcome">
+      <h1 id="welcome">Welcome to Creative Technology</h1>
+      <p>We teach programming, design, and digital media. Students build websites, test prototypes, and produce short media projects.</p>
+    </section>
+    <section class="wrap section" id="programs" aria-labelledby="program-title">
+      <h2 id="program-title">Academic programs</h2>
+      <div class="program-list">
+        <article class="program">
+          <img class="program-image" src="assets/laptop-code.jpg" alt="A person typing at a laptop" loading="lazy">
+          <div class="program-copy"><h3>BS Creative Computing</h3><p>Learn programming, generative art, and web development through projects that turn code into visual and interactive work.</p></div>
+        </article>
+        <article class="program">
+          <img class="program-image" src="assets/paper-sketch.jpg" alt="A mobile interface sketched on graph paper" loading="lazy">
+          <div class="program-copy"><h3>BS Interaction Design</h3><p>Work with user research, interface design, and physical prototypes to create experiences for screens and spaces.</p></div>
+        </article>
+        <article class="program">
+          <img class="program-image" src="assets/video-camera.jpg" alt="A video camera with a mounted microphone" loading="lazy">
+          <div class="program-copy"><h3>BS Digital Media</h3><p>Develop skills in digital storytelling, motion graphics, and visual communication through studio assignments.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="faculty section" id="faculty" aria-labelledby="faculty-title">
+      <div class="wrap">
+        <h2 id="faculty-title">Faculty members</h2>
+        <p class="section-note">Sample faculty directory</p>
+        <div class="faculty-list">
+          <article class="person"><img class="portrait" src="assets/profile.png" alt="" width="32" height="32" loading="lazy"><div><h3>Dr. Samina Raza</h3><p>Dean</p></div></article>
+          <article class="person"><img class="portrait" src="assets/profile.png" alt="" width="32" height="32" loading="lazy"><div><h3>Dr. Farhan Malik</h3><p>Head of Department</p></div></article>
+          <article class="person"><img class="portrait" src="assets/profile.png" alt="" width="32" height="32" loading="lazy"><div><h3>Ms. Zoya Ahmed</h3><p>Lecturer and favourite faculty member</p></div></article>
+          <article class="person"><img class="portrait" src="assets/profile.png" alt="" width="32" height="32" loading="lazy"><div><h3>Mr. Usman Tariq</h3><p>Lecturer and class advisor</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section admissions" id="admissions" aria-labelledby="admissions-title">
+      <div>
+        <h2 id="admissions-title">Admission inquiry</h2>
+        <p>Ask about a program, entry requirements, or the application process.</p>
+        <p class="section-note">This class project validates sample inquiries in the browser.</p>
+      </div>
+      <form id="inquiry" novalidate>
+        <p class="required-note">All fields are required.</p>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error"><small class="error" id="name-error"></small></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="160" required aria-describedby="email-error"><small class="error" id="email-error"></small></div>
+        <div class="field"><label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" maxlength="24" required aria-describedby="mobile-help mobile-error"><small id="mobile-help">For example, 0300 1234567 or +92 300 1234567.</small><small class="error" id="mobile-error"></small></div>
+        <div class="field"><label for="program">Academic program</label><select id="program" name="program" required aria-describedby="program-error"><option value="">Select a program</option><option>BS Creative Computing</option><option>BS Interaction Design</option><option>BS Digital Media</option></select><small class="error" id="program-error"></small></div>
+        <div class="field wide"><label for="description">Inquiry description</label><textarea id="description" name="description" rows="4" maxlength="600" required aria-describedby="description-error"></textarea><small class="error" id="description-error"></small></div>
+        <div class="wide"><button class="button" type="submit">Submit inquiry</button><p class="status" id="confirmation" role="status"></p></div>
+      </form>
+    </section>
+  </main>
+  <footer>
+  <div class="wrap">
+    <span>AICT Lab Project</span>
+    <details>
+      <summary>Image credits</summary>
+      <p>All images are listed under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> on Wikimedia Commons.</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:ComputerProgrammer.jpg">Computer programmer</a> by Free-Photos</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rough_mobile_UX_sketch.jpg">Paper interface sketch</a> by Jfietkau</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Video_Camera_%26_Microphone.jpg">Video camera and microphone</a> by Panelxf</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:DefaultPortrait.png">Profile placeholder</a> by MlleLabelle</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+</body>
+</html>
